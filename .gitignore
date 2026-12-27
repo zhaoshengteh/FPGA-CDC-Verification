@@ -2,6 +2,9 @@ build_quartus/
 results/
 verification/formal/sync_fifo_*/
 verification/formal/async_fifo_*/
+verification/formal/sync_fifo/
+verification/formal/async_fifo/
+*.sqlite
 *.log
 *.jou
 __pycache__/
