@@ -1,0 +1,125 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'src_clk'
+Slack : 6.048
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Setup 'dst_clk'
+Slack : 11.259
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'src_clk'
+Slack : 0.384
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'dst_clk'
+Slack : 0.402
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'src_clk'
+Slack : 7.499
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'dst_clk'
+Slack : 13.042
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Removal 'dst_clk'
+Slack : 0.738
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Removal 'src_clk'
+Slack : 1.512
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'src_clk'
+Slack : 4.633
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'dst_clk'
+Slack : 7.150
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'src_clk'
+Slack : 6.420
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'dst_clk'
+Slack : 11.589
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'src_clk'
+Slack : 0.337
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'dst_clk'
+Slack : 0.353
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'src_clk'
+Slack : 7.681
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'dst_clk'
+Slack : 13.219
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Removal 'dst_clk'
+Slack : 0.683
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Removal 'src_clk'
+Slack : 1.336
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'src_clk'
+Slack : 4.651
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'dst_clk'
+Slack : 7.163
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'src_clk'
+Slack : 8.080
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'dst_clk'
+Slack : 13.185
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'src_clk'
+Slack : 0.173
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'dst_clk'
+Slack : 0.181
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'src_clk'
+Slack : 8.724
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'dst_clk'
+Slack : 14.002
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'dst_clk'
+Slack : 0.345
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'src_clk'
+Slack : 0.698
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'src_clk'
+Slack : 4.374
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'dst_clk'
+Slack : 6.877
+TNS   : 0.000
+
+------------------------------------------------------------

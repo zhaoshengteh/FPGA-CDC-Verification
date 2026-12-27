@@ -1,0 +1,5 @@
+# Resume Bullet Points — FPGA CDC & Formal Verification Subsystem
+
+- Engineered a synthesizable multi-clock CDC IP library in SystemVerilog (`sync_2ff`, async-assert/sync-deassert `reset_sync`, closed-loop toggle+ACK `pulse_sync`, `sync_fifo`, and Clifford Cummings Gray-code `async_fifo`) with vendor `ASYNC_REG`/`SYNCHRONIZER_IDENTIFICATION` attributes and bounded `set_max_delay` SDC/XDC templates.
+- Built a multi-methodology verification environment combining SystemVerilog assertions (226/226 passing checks), `cocotb`/`pytest` randomized multi-clock scoreboards across 4 clock-ratio/phase regimes (440 words, 100% corner coverage), and SymbiYosys + Z3 formal proofs (`bmc` + `prove` k-induction and `multiclock` Gray-code transition/non-overflow invariants).
+- Synthesized and timing-closed `cdc_bridge_top` in Intel Quartus Prime 18.1 on Cyclone IV E (`EP4CE115F29C7`), achieving 250.0 MHz restricted Fmax across both domains (`src_clk` 253.0 MHz / `dst_clk` 267.3 MHz) in 82 logic elements with TimeQuest verifying all 15 synchronizer chains (8.694 ns worst-case settling time).
