@@ -1,0 +1,19 @@
+[tasks]
+bmc
+
+[options]
+mode bmc
+depth 20
+multiclock on
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv sync_2ff.sv async_fifo.sv
+chparam -set DATA_WIDTH 8 -set ADDR_WIDTH 3 async_fifo
+prep -top async_fifo
+
+[files]
+../../rtl/sync_2ff.sv
+../../rtl/async_fifo.sv
