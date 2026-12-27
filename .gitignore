@@ -1,0 +1,9 @@
+build_quartus/
+results/
+verification/formal/sync_fifo_*/
+verification/formal/async_fifo_*/
+*.log
+*.jou
+__pycache__/
+*.pyc
+.pytest_cache/

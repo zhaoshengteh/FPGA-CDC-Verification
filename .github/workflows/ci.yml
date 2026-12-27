@@ -1,0 +1,23 @@
+name: CDC & Formal Verification CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog verilator python3-pip
+          pip3 install cocotb pytest
+      - name: Verilator Lint
+        run: make lint
+      - name: Run SystemVerilog CDC Testbench
+        run: make sim
+      - name: Run cocotb + pytest Multi-Clock Verification
+        run: make cocotb
